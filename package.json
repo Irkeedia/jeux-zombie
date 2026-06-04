@@ -1,0 +1,10 @@
+{
+  "name": "dead-grid",
+  "version": "1.0.0",
+  "description": "DEAD GRID — jeu de survie horreur zombie top-down",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  }
+}
