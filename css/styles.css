@@ -1,4 +1,6 @@
-@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Share+Tech+Mono&display=swap');
+@font-face{font-family:'Chakra Petch';font-weight:600;font-display:swap;src:url('/fonts/chakra-petch-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:'Chakra Petch';font-weight:700;font-display:swap;src:url('/fonts/chakra-petch-latin-700-normal.woff2') format('woff2')}
+@font-face{font-family:'Share Tech Mono';font-weight:400;font-display:swap;src:url('/fonts/share-tech-mono-latin-400-normal.woff2') format('woff2')}
 
 :root {
   --bg: #040406;
@@ -343,3 +345,7 @@ h1 .b {
   font-size: 11px;
   margin-top: 6px;
 }
+
+.legalfoot{margin-top:18px;font:400 11px 'Share Tech Mono',monospace;color:#7a8a82;letter-spacing:.05em}
+.legalfoot a{color:#9fe3c0;text-decoration:none;opacity:.8}
+.legalfoot .age{display:block;margin-bottom:4px;color:#c98}
